@@ -1,0 +1,4 @@
+﻿Migration Commands:
+
+Add =>
+dotnet ef migrations add InitialCreate --project Infrastructure --startup-project Web.Api
